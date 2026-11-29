@@ -19,3 +19,11 @@ F = (C * 9/5) + 32
 
 - C++
 - iostream
+
+## How to Run
+
+1. Open the project directory in your terminal.
+2. Compile the source code:
+
+   ```bash
+   g++ temperature-converter/main.cpp -o temperature-converter.exe
