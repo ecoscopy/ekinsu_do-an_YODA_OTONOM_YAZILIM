@@ -20,6 +20,7 @@ F = (C * 9/5) + 32
 - C++
 - iostream
 
+<<<<<<< HEAD
 ## How to Run
 
 1. Open the project directory in your terminal.
@@ -27,3 +28,7 @@ F = (C * 9/5) + 32
 
    ```bash
    g++ temperature-converter/main.cpp -o temperature-converter.exe
+=======
+#yenilik
+bu proje git ve github öğrenme sürecimin bir parçası
+>>>>>>> c808635d5e0b6e1f85f71e6021ca62f2055b3ed5
