@@ -19,3 +19,6 @@ F = (C * 9/5) + 32
 
 - C++
 - iostream
+
+#yenilik
+bu proje git ve github öğrenme sürecimin bir parçası
